@@ -1,0 +1,9 @@
+{
+  "enabled": false,
+  "smtp_host": "smtp.gmail.com",
+  "smtp_port": 587,
+  "smtp_user": "sensozeren@gmail.com",
+  "smtp_pass": "ygjpzbmrwdhizdkk",
+  "to_email": "sensozeren@gmail.com",
+  "send_cooldown_sec": 100.0
+}
